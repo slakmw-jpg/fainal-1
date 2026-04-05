@@ -2,7 +2,8 @@
 import { ref, onMounted } from 'vue'
 
 
-const API_URL = 'https://kochchakorn.app.n8n.cloud/webhook/equipment-api'
+const API_URL = 'http://localhost:5678/webhook/equipment-api'
+
 
 const items = ref([])
 const loading = ref(true)
